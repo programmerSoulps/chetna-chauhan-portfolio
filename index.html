@@ -889,15 +889,18 @@
     .marquee-track:not(.reverse) span:nth-child(5n+4) { color: var(--rose); }
     .marquee-track:not(.reverse) span:nth-child(5n+5) { color: var(--amber); }
 
-    .marquee-track.reverse span:nth-child(9n+1) { color: var(--accent-strong); }
-    .marquee-track.reverse span:nth-child(9n+2) { color: var(--mint); }
-    .marquee-track.reverse span:nth-child(9n+3) { color: var(--amber); }
-    .marquee-track.reverse span:nth-child(9n+4) { color: var(--peach); }
-    .marquee-track.reverse span:nth-child(9n+5) { color: var(--rose); }
-    .marquee-track.reverse span:nth-child(9n+6) { color: var(--lilac); }
-    .marquee-track.reverse span:nth-child(9n+7) { color: var(--sky); }
-    .marquee-track.reverse span:nth-child(9n+8) { color: var(--peach); }
-    .marquee-track.reverse span:nth-child(9n+9) { color: var(--lilac); }
+    .marquee-track.reverse span:nth-child(12n+1) { color: var(--accent-strong); }
+    .marquee-track.reverse span:nth-child(12n+2) { color: var(--mint); }
+    .marquee-track.reverse span:nth-child(12n+3) { color: var(--amber); }
+    .marquee-track.reverse span:nth-child(12n+4) { color: var(--peach); }
+    .marquee-track.reverse span:nth-child(12n+5) { color: var(--rose); }
+    .marquee-track.reverse span:nth-child(12n+6) { color: var(--lilac); }
+    .marquee-track.reverse span:nth-child(12n+7) { color: var(--sky); }
+    .marquee-track.reverse span:nth-child(12n+8) { color: var(--peach); }
+    .marquee-track.reverse span:nth-child(12n+9) { color: var(--lilac); }
+    .marquee-track.reverse span:nth-child(12n+10) { color: var(--mint); }
+    .marquee-track.reverse span:nth-child(12n+11) { color: var(--rose); }
+    .marquee-track.reverse span:nth-child(12n+12) { color: var(--amber); }
 
     .tech-chip:nth-child(1) { --c: var(--sky); }
     .tech-chip:nth-child(2) { --c: var(--amber); }
@@ -908,6 +911,9 @@
     .tech-chip:nth-child(7) { --c: var(--lilac); }
     .tech-chip:nth-child(8) { --c: var(--amber); }
     .tech-chip:nth-child(9) { --c: var(--mint); }
+    .tech-chip:nth-child(10) { --c: var(--sky); }
+    .tech-chip:nth-child(11) { --c: var(--rose); }
+    .tech-chip:nth-child(12) { --c: var(--lilac); }
 
     .tech-chip {
       background: linear-gradient(135deg, color-mix(in srgb, var(--c, var(--accent)) 14%, var(--surface)) 0%, var(--surface) 75%);
@@ -1115,7 +1121,7 @@
 
       <div class="expertise">
         <h3>Starting out as an <em>expert</em> in full-stack web &amp; app development.</h3>
-        <p>From mobile apps to web platforms, I build the interface and the backend that powers it, with the design kept in mind throughout.</p>
+        <p>I work as a MERN stack developer (MongoDB, Express, React, Node.js) and also build with Next.js. From mobile apps to full web platforms, I build the interface and the backend that powers it, with the design kept in mind throughout.</p>
         <div class="tech-grid">
           <div class="tech-chip" style="--d:0s"><span class="tech-icon">Fl</span><div><strong>Flutter</strong><small>iOS, Android &amp; web apps</small></div></div>
           <div class="tech-chip" style="--d:.4s"><span class="tech-icon">Fb</span><div><strong>Firebase</strong><small>Auth, database &amp; hosting</small></div></div>
@@ -1126,14 +1132,17 @@
           <div class="tech-chip" style="--d:2.4s"><span class="tech-icon">H5</span><div><strong>HTML &amp; CSS</strong><small>Responsive front-ends</small></div></div>
           <div class="tech-chip" style="--d:2.8s"><span class="tech-icon">JS</span><div><strong>JavaScript</strong><small>Interactive experiences</small></div></div>
           <div class="tech-chip" style="--d:3.2s"><span class="tech-icon">Fg</span><div><strong>Figma &amp; UI/UX</strong><small>Design before code</small></div></div>
+          <div class="tech-chip" style="--d:3.6s"><span class="tech-icon">Re</span><div><strong>React</strong><small>Component-based interfaces</small></div></div>
+          <div class="tech-chip" style="--d:4s"><span class="tech-icon">Nx</span><div><strong>Next.js</strong><small>Fast, SEO-friendly apps</small></div></div>
+          <div class="tech-chip" style="--d:4.4s"><span class="tech-icon">Ex</span><div><strong>Express.js</strong><small>APIs &amp; server routes</small></div></div>
         </div>
       </div>
     </section>
 
     <div class="marquee" aria-hidden="true">
       <div class="marquee-track reverse">
-        <span>Flutter</span><span>Firebase</span><span>REST APIs</span><span>Node.js</span><span>MongoDB</span><span>Payment gateways</span><span>HTML &amp; CSS</span><span>JavaScript</span><span>Figma</span>
-        <span>Flutter</span><span>Firebase</span><span>REST APIs</span><span>Node.js</span><span>MongoDB</span><span>Payment gateways</span><span>HTML &amp; CSS</span><span>JavaScript</span><span>Figma</span>
+        <span>Flutter</span><span>Firebase</span><span>REST APIs</span><span>Node.js</span><span>MongoDB</span><span>Express.js</span><span>React</span><span>Next.js</span><span>Payment gateways</span><span>HTML &amp; CSS</span><span>JavaScript</span><span>Figma</span>
+        <span>Flutter</span><span>Firebase</span><span>REST APIs</span><span>Node.js</span><span>MongoDB</span><span>Express.js</span><span>React</span><span>Next.js</span><span>Payment gateways</span><span>HTML &amp; CSS</span><span>JavaScript</span><span>Figma</span>
       </div>
     </div>
 
