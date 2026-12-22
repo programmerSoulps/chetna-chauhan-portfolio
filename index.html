@@ -1542,8 +1542,28 @@
     .ico.big { width: 64px; height: 64px; border-radius: 18px; }
     .ico.big svg { width: 30px; height: 30px; }
 
+    .fact .ico,
+    .big-stats .fact .ico {
+      display: grid;
+      place-items: center;
+      margin: 0 0 18px;
+      color: var(--c, var(--accent));
+      font-size: 0;
+    }
+
     .contact-method .ico { margin-bottom: 4px; }
     .work-card .ico.big { margin-bottom: auto; }
+
+    /* ---------- Wide service card ---------- */
+    .service.wide { grid-column: 1 / -1; order: -2; }
+    .service:nth-child(2) { order: -1; }
+
+    @media (min-width: 861px) {
+      .service.wide { display: grid; grid-template-columns: auto 1fr; column-gap: 24px; align-items: start; }
+      .service.wide .ico { grid-row: span 3; margin-bottom: 0; }
+      .service.wide .service-num { grid-column: 2; margin-bottom: 6px; }
+      .service.wide h3, .service.wide p, .service.wide ul { grid-column: 2; }
+    }
 
     /* ---------- Responsive ---------- */
     @media (max-width: 860px) {
@@ -1804,7 +1824,7 @@
       <div class="services-list">
         <article class="service">
           <span class="ico" style="--c:var(--peach)"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg></span>
-          <span class="service-num">01</span>
+          <span class="service-num">03</span>
           <h3>Product & UI design</h3>
           <p>Wireframes, user flows and polished screens that keep people focused on what matters most.</p>
           <ul><li>Wireframing</li><li>Prototyping</li><li>Design systems</li></ul>
@@ -1818,17 +1838,24 @@
         </article>
         <article class="service">
           <span class="ico" style="--c:var(--rose)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="8" cy="10" r="1.2"/><circle cx="12" cy="7.5" r="1.2"/><circle cx="16" cy="10" r="1.2"/></svg></span>
-          <span class="service-num">03</span>
+          <span class="service-num">04</span>
           <h3>Brand & identity</h3>
           <p>Colour, type and layout choices that give a brand a consistent voice across every touchpoint.</p>
           <ul><li>Colour systems</li><li>Typography</li><li>Visual identity</li></ul>
         </article>
         <article class="service">
           <span class="ico" style="--c:var(--sky)"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span>
-          <span class="service-num">04</span>
+          <span class="service-num">05</span>
           <h3>Portfolio & content</h3>
           <p>Personal sites and project pages that tell your story clearly and make your work easy to explore.</p>
           <ul><li>Case studies</li><li>Portfolio sites</li><li>Content structure</li></ul>
+        </article>
+        <article class="service wide">
+          <span class="ico" style="--c:var(--sky)"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+          <span class="service-num">01</span>
+          <h3>App development for Android &amp; iOS</h3>
+          <p>One Flutter codebase that runs on both Android and iOS, so you get two apps without building everything twice.</p>
+          <ul><li>Flutter</li><li>Android &amp; iOS</li><li>Firebase</li><li>REST APIs</li><li>Payment gateways</li></ul>
         </article>
       </div>
     </section>
